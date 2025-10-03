@@ -1,0 +1,55 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes útiles
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{geometry}
+\usepackage{verbatim} % Para incluir arquivos de texto
+\usepackage{listings} % Para exibir código/outputs de terminal
+
+\geometry{margin=2.5cm}
+
+% Encabezado/Pie
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Relatório de Investigação – Phishing MEI}
+\fancyfoot[C]{\thepage}
+
+\title{Relatório de Investigação de Possível Phishing no Cadastro MEI}
+\author{Gonzalo Hernán Velazco}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Introdução}
+Breve resumo do objetivo: investigar e documentar possíveis tentativas de phishing relacionadas ao cadastro MEI.
+
+\section{Metodologia}
+Ferramentas utilizadas: \texttt{whois}, \texttt{dig}, análise de cabeçalhos de e-mail, inspeção de domínios etc.
+
+\section{Achados Técnicos}
+\subsection{Domínio suspeito: vwoliveira.com.br}
+Descrição inicial dos achados.
+
+\section{Conclusão}
+Síntese da análise e recomendações.
+
+\newpage
+\appendix
+\section{Evidências}
+Nesta seção incluímos os outputs de console obtidos durante a investigação.
+
+\subsection{WHOIS – vwoliveira.com.br}
+\verbatiminput{evidencias/whois_vwoliveira.txt}
+
+\subsection{Registros DNS – vwoliveira.com.br}
+\verbatiminput{evidencias/mx_vwoliveira.txt}
+
+\end{document}
